@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Roamly — discover your next unforgettable journey.">
+<title>Roamly | Find your somewhere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+<script src="./js/script.js" defer></script>
+</head>
+<body>
+<div class="announcement">✦ THOUGHTFUL TRIPS · BEAUTIFUL PLACES · MEMORIES THAT LAST</div>
+<header><div class="nav container"><a class="logo" href="#home">ROAM<span>LY.</span></a>
+<button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#about">Our story</a><a href="#contact">Contact</a></nav>
+<button class="btn primary" data-book>Plan a trip ↗</button></div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-content"><p class="eyebrow">GO WHERE YOU FEEL MOST ALIVE</p><h1>Find your<br><em>somewhere.</em></h1><p class="intro">Thoughtful journeys, extraordinary places and little moments that become your favourite stories.</p><a class="btn cream" href="#destinations">Explore destinations →</a></div></section>
+<div class="container search-wrap"><form id="searchForm" class="search">
+<label>Where to?<input id="destination" placeholder="Bali, Paris, Himalayas..."></label>
+<label>When?<input id="month" type="month"></label>
+<label>Travellers<select id="people"><option>2 travellers</option><option>1 traveller</option><option>3 travellers</option><option>4 travellers</option><option>5+ travellers</option></select></label>
+<button class="btn primary">Find my trip ↗</button></form></div>
+<section class="section container" id="destinations"><div class="heading"><div><p class="eyebrow">A WORLD OF POSSIBILITIES</p><h2>Places to fall for<span>.</span></h2></div><p>From slow mornings by the sea to mountain air and city lights, find a place that feels like yours.</p></div>
+<div class="destinations">
+<a class="destination tall" href="#packages" data-place="Bali"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85" alt="Bali tropical landscape"><div><small>INDONESIA</small><h3>Bali</h3><p>Island days & soulful stays</p></div></a>
+<a class="destination" href="#packages" data-place="Switzerland"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85" alt="Swiss alpine scenery"><div><small>EUROPE</small><h3>Switzerland</h3><p>Alpine air & quiet wonder</p></div></a>
+<a class="destination" href="#packages" data-place="Paris"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85" alt="Paris Eiffel Tower"><div><small>FRANCE</small><h3>Paris</h3><p>Art, cafés & romance</p></div></a>
+<a class="destination" href="#packages" data-place="Maldives"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85" alt="Maldives island resort"><div><small>INDIAN OCEAN</small><h3>Maldives</h3><p>Blue horizons & barefoot luxury</p></div></a>
+</div></section>
+<section class="section beige" id="packages"><div class="container"><div class="heading"><div><p class="eyebrow">MADE FOR THE MOMENT</p><h2>Journeys worth taking<span>.</span></h2></div><p>Sample escapes with room for discovery. Choose your pace and let the details fall into place.</p></div>
+<div class="filters" id="filters"><button class="active" data-filter="all">All trips</button><button data-filter="beach">Beach</button><button data-filter="adventure">Adventure</button><button data-filter="culture">Culture</button></div>
+<div class="cards" id="cards">
+<article class="card" data-kind="beach" data-search="bali island escape indonesia beach"><div class="photo"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=85" alt="Tropical Bali beach"><span>GUEST FAVOURITE</span><button class="heart" aria-label="Save trip">♡</button></div><div class="card-body"><small>◷ 6 days / 5 nights　 ★ 4.9</small><h3>Bali Island Escape</h3><p>Temple sunsets, emerald rice terraces and turquoise water.</p><div class="card-foot"><b>₹34,999 <small>/ person</small></b><button class="btn soft" data-book="Bali Island Escape">Explore ↗</button></div></div></article>
+<article class="card" data-kind="adventure" data-search="himalayan hideaway himachal india adventure"><div class="photo"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Snowy Himalayan peaks"><span>ADVENTURE</span><button class="heart" aria-label="Save trip">♡</button></div><div class="card-body"><small>◷ 5 days / 4 nights　 ★ 4.8</small><h3>Himalayan Hideaway</h3><p>Mountain trails, crisp mornings and cosy nature stays.</p><div class="card-foot"><b>₹19,999 <small>/ person</small></b><button class="btn soft" data-book="Himalayan Hideaway">Explore ↗</button></div></div></article>
+<article class="card" data-kind="culture" data-search="paris france city culture europe"><div class="photo"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=85" alt="Parisian architecture"><span>CITY BREAK</span><button class="heart" aria-label="Save trip">♡</button></div><div class="card-body"><small>◷ 4 days / 3 nights　 ★ 4.9</small><h3>A Little Paris</h3><p>Charming streets, art-filled afternoons and café culture.</p><div class="card-foot"><b>₹59,999 <small>/ person</small></b><button class="btn soft" data-book="A Little Paris">Explore ↗</button></div></div></article>
+</div><p id="empty" class="empty" hidden>No matching sample packages. Try Bali, Paris or Himalayan.</p><p class="disclaimer">Sample prices and ratings are illustrative only, not live travel offers.</p>
+</div></section>
+<section class="section container story" id="about"><div class="story-img"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1100&q=85" alt="Peaceful mountain lake"><div class="stamp">Go beyond<br><b>the ordinary</b></div></div><div><p class="eyebrow">THE ROAMLY WAY</p><h2>Travel should<br>feel like <em>you.</em></h2><p class="muted">The best journeys are more than places on a map. They're the people you meet, flavours you remember and moments that stay long after you return.</p><div class="benefits"><p>✦ <b>Thoughtful itineraries</b><small>Trips designed with care.</small></p><p>♡ <b>Personal touches</b><small>Ideas shaped around you.</small></p><p>⌖ <b>Local inspiration</b><small>Discover beyond the usual.</small></p><p>☼ <b>Friendly support</b><small>A helping hand along the way.</small></p></div><button class="btn primary" data-book>Let's plan together ↗</button></div></section>
+<section class="container quote"><p class="eyebrow">KIND WORDS, BIG MEMORIES</p><div>★★★★★</div><blockquote>“The best souvenir is the feeling you bring home.”</blockquote><small>A LITTLE REMINDER FROM ROAMLY</small></section>
+<section class="newsletter" id="contact"><div class="container news-inner"><div><p class="eyebrow">NOTES FROM SOMEWHERE</p><h2>A little inspiration<br>for your inbox.</h2><p class="muted">Travel ideas, destination stories and occasional offers.</p></div><form id="newsletter"><input type="email" placeholder="Your email address" required><button class="btn primary">Count me in ↗</button></form></div></section>
+</main>
+<footer><div class="container footer"><div><a class="logo foot-logo" href="#home">ROAM<span>LY.</span></a><p>Find your somewhere. Thoughtful trips and memories that last.</p></div><div><b>EXPLORE</b><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#about">Our story</a></div><div><b>CONNECT</b><a href="mailto:hello@example.com">hello@example.com</a><a href="https://www.instagram.com/">Instagram ↗</a><a href="https://www.linkedin.com/">LinkedIn ↗</a></div></div><div class="container copyright">© <span id="year"></span> Roamly Travel · Portfolio demo</div></footer>
+<div class="modal" id="modal"><div class="modal-box"><button class="x" id="close" aria-label="Close">×</button><p class="eyebrow">YOUR NEXT CHAPTER</p><h2>Let's plan your escape.</h2><p class="muted">Share a few details for your trip enquiry.</p><form id="bookingForm"><label>Your name<input name="name" required minlength="2"></label><label>Email<input name="email" type="email" required></label><label>Destination<input id="bookPlace" name="destination" required></label><div class="two"><label>Travel date<input type="date" id="travelDate" name="date" required></label><label>Travellers<select name="travellers"><option>2</option><option>1</option><option>3</option><option>4</option><option>5+</option></select></label></div><button class="btn primary">Prepare enquiry ↗</button></form><small class="muted">Demo only: this form does not send or store your personal details. Connect a backend before accepting real enquiries.</small></div></div>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>
